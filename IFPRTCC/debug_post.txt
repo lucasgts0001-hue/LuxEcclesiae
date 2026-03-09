@@ -1,0 +1,24 @@
+2025-10-13 15:22:49 POST:
+Array
+(
+    [data_pagamento] => 2025-10-13
+    [id_func] => 1
+    [tipo] => compras
+    [valor] => 500
+    [descricao] => roberts===
+    [salvar] => 
+)
+
+
+2025-10-13 15:31:57 POST:
+Array
+(
+    [data_pagamento] => 2025-10-13
+    [id_func] => 1
+    [tipo] => salário
+    [valor] => 15000
+    [descricao] => Sálario dona Neuza
+    [salvar] => 
+)
+
+
